@@ -6,7 +6,7 @@ Several features are provided out-of-the-box, ORM, Caching, REST, Containerizati
 
 # Resources
 
-* [Getting Started](#/Getting-Started)
+* [Getting Started](/Getting-Started)
 * API Reference
 * Tutorials
 * Plugins
