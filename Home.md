@@ -1,13 +1,16 @@
-**Zen is platform-independent, opinionated .NET Core middleware that simplifies the implementation of data-driven, API-focused apps.** 
+## Zen is a platform-independent .NET Core middleware that simplifies the implementation of data-driven, API-enabled apps.
 
-Its core aspect is the ability to handle data for multiple connectors at the same time, regardless of the target database: Both relational and document (no-SQL) models are supported.
+As it name implies, it takes inspiration from the Zen practice:
+* Do one thing at a time, deliberately and completely.
+* Think about what is necessary.
+* Smile and serve others.
 
-Several features are provided out-of-the-box, ORM, Caching, REST, Containerization, environment isolation - the list goes on; Zen takes care of the moving parts, allowing you to focus on your what's important.
+Projects are born out of an idea and evolve through well-known stages: What is born as a proof-of-concept can eventually grow to a multi-layered ecosystem after several iterations, and not all changes are straightforward.
 
-# Resources
+Zen helps you along the way. Several features are provided out-of-the-box: ORM, Caching, REST, Containerization, environment isolation - the list goes on; It takes care of the moving parts, allowing you to focus on your what's important.
 
-* [Getting Started](Getting-Started)
-* API Reference
-* Tutorials
-* Plugins
+### Ready? Let's get started.
+
+* [The Journey](the-journey)
+* [API Reference](api-reference)
 
